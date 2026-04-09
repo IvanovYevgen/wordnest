@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "240203083587",
+    "project_id": "zero-smoking",
+    "storage_bucket": "zero-smoking.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:240203083587:android:1199a1d55fcd057c7909f6",
+        "android_client_info": {
+          "package_name": "com.envisionscriptltd.wordnest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "240203083587-jsqvj0m4dokgl24q7dn1rmn0feugv9mk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.envisionscriptltd.wordnest",
+            "certificate_hash": "bb618abe62c88c07a6ab05127cb48e9cf7098bf2"
+          }
+        },
+        {
+          "client_id": "240203083587-s46jnl3s1gu38n6mj5k3op4o9iuh495n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBP20THRKjkUsev9VnkSAQL9Q0ux7vQPCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "240203083587-s46jnl3s1gu38n6mj5k3op4o9iuh495n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
